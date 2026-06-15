@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto';
+}
+
+.timer-bg-container {
+  background-color: #cffcf1;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.heading {
+  text-align: center;
+  color: #1e293b;
+  font-size: 42px;
+  margin-bottom: 40px;
+}
+
+.timer-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+/* Timer Circle */
+.timer-circle-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/digital-timer-elapsed-bg.png');
+  background-size: cover;
+  background-position: center;
+  width: 450px;
+  height: 450px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.timer-circle {
+  background-color: #ffffff;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.timer-text {
+  color: #00d9f5;
+  font-size: 48px;
+  margin: 0;
+}
+
+.status-text {
+  color: #1e293b;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Buttons */
+.controls-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.buttons-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.control-button {
+  background-color: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.icon {
+  width: 35px;
+  margin-right: 8px;
+}
+
+.button-text {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.limit-text {
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 30px;
+}
+
+.timer-limit-container {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.limit-btn {
+  background-color: transparent;
+  border: none;
+  font-size: 38px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.limit-value {
+  background-color: #00d9f5;
+  padding: 10px 35px;
+  border-radius: 10px;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0 20px;
+}
+
+/* Small & Extra Small Devices */
+@media screen and (max-width: 767px) {
+  .timer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .control-button {
+    flex-direction: column;
+  }
+
+  .icon {
+    margin-right: 0;
+    margin-bottom: 5px;
+  }
+
+  .button-text {
+    font-size: 18px;
+  }
+
+  .timer-circle-container {
+    width: 300px;
+    height: 300px;
+  }
+
+  .timer-circle {
+    width: 140px;
+    height: 140px;
+  }
+
+  .timer-text {
+    font-size: 36px;
+  }
+
+  .status-text {
+    font-size: 20px;
+  }
+}
